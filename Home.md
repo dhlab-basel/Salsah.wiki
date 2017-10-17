@@ -1,1 +1,1 @@
-Welcome to the Salsah wiki!
+Please visit our [documentation page](https://dhlab-basel.github.io/Salsah)
